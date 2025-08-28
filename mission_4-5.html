@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-direction: column;
+            height: 70vh; /* 画面の高さ全体を使う */
+            background-color: white;
+            border-radius: 20%;
+            margin: 30px;
+            padding: 30px;
+        }
+        body{
+            background-color: cornflowerblue;
+            
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>占い</h1>
+        <h2>あなたの占い結果は...</h2>
+        <div id="uranai"></div>
+
+    <button onclick="fortun()">占う</button>
+    </div>
+
+    
+
+    <script src="mission_4-5.js"></script>
+    
+</body>
+</html>

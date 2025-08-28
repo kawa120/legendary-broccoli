@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div>
+    <p>ポケモン名:</p>
+    <input type="text" id="pokemonInput" placeholder="例: ditto">
+    <button onclick="getPokemonData(document.getElementById('pokemonInput').value)">取得</button>
+    <div id="name">ここに表示</div>
+</div>
+
+<div>
+    <p>木の実ID:</p>
+    <input type="text" id="berryInput" placeholder="例: 1">
+    <button onclick="getPokemonData1(document.getElementById('berryInput').value)">取得</button>
+    <div id="kinomi">ここに表示</div>
+</div>
+
+<div>
+    <p>天気ID:</p>
+    <input type="text" id="textid" placeholder="例: 130010">
+    <button onclick="getWeatherData(document.getElementById('textid').value)">取得</button>
+    <div id="tennki">ここに表示</div>
+</div>
+
+    <script src="mission_5_1.js"></script>
+</body>
+</html>
